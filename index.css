@@ -1,0 +1,37 @@
+
+body {
+    width: 1200px;
+    margin: auto;
+    padding: 1rem;
+}
+caption {
+    font-size: 3rem;
+}
+table {
+
+    border: 1px solid black;
+     border-collapse: collapse;
+}
+tr td {
+    border: 1px solid black;
+    width: 70px;
+    height: 70px;
+}
+tr:nth-child(odd) td:nth-child(even) {
+    background-color: black;
+}
+tr:nth-child(even) td:nth-child(odd) {
+    background-color: black;
+}
+table i {
+    padding-left: 15px;
+}
+.fa-solid {
+    font-size: 30px;
+}
+.fa-chess  {
+    color: black;    
+}
+.fa-chess-queen {
+    color: white;
+}
